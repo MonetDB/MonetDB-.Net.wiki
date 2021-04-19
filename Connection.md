@@ -1,5 +1,3 @@
-# Connection
-
 ## Creating a connection
 ```
 MonetDbConnection conn = new MonetDbConnection("Host=localhost;port=50000;Database=demo;username=monetdb;password=monetdb")
