@@ -21,7 +21,7 @@ Supported parameters that for the connection string. Parameters are seperated by
 
 * database
 
-Database name.
+  Database name.
 
 * poolminimum
 
