@@ -8,7 +8,8 @@ Supported parameters that for the connection string. Parameters are seperated by
 
 * Host
 
-Where the database is hosted. Tip: if you want a remote connection (for let's say a Raspberry Pi), when invoking `mserver5` use `mserver5 --set mapi_listenaddr=all`. This way, the database server is callable at the host name.
+  Where the database is hosted. Tip: if you want a remote connection (for let's say a Raspberry Pi), when invoking `mserver5` use `mserver5 --set 
+  mapi_listenaddr=all`. This way, the database server is callable with the host name.
 
 * username
 
